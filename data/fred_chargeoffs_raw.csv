@@ -1,0 +1,472 @@
+loan_type,fred_id,note,date,rate
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1985-01-01,1.9
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1985-04-01,2.26
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1985-07-01,2.67
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1985-10-01,2.91
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1986-01-01,3.13
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1986-04-01,3.2
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1986-07-01,3.39
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1986-10-01,3.39
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1987-01-01,3.45
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1987-04-01,3.34
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1987-07-01,3.16
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1987-10-01,3.21
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1988-01-01,3.18
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1988-04-01,3.24
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1988-07-01,3.21
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1988-10-01,3.12
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1989-01-01,3.13
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1989-04-01,3.16
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1989-07-01,3.07
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1989-10-01,3.21
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1990-01-01,3.1
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1990-04-01,3.21
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1990-07-01,3.55
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1990-10-01,3.79
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1991-01-01,4.18
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1991-04-01,4.6
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1991-07-01,4.83
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1991-10-01,4.59
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1992-01-01,4.91
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1992-04-01,4.78
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1992-07-01,4.34
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1992-10-01,4.47
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1993-01-01,4.1
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1993-04-01,3.95
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1993-07-01,3.69
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1993-10-01,3.34
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1994-01-01,3.31
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1994-04-01,3.02
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1994-07-01,2.97
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1994-10-01,3.08
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1995-01-01,2.93
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1995-04-01,3.27
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1995-07-01,3.67
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1995-10-01,3.93
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1996-01-01,4.22
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1996-04-01,4.45
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1996-07-01,4.46
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1996-10-01,4.65
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1997-01-01,4.92
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1997-04-01,5.38
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1997-07-01,5.49
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1997-10-01,5.4
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1998-01-01,5.25
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1998-04-01,5.21
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1998-07-01,5.27
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1998-10-01,5.06
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1999-01-01,4.92
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1999-04-01,4.33
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1999-07-01,4.48
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",1999-10-01,4.46
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2000-01-01,4.53
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2000-04-01,4.1
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2000-07-01,4.23
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2000-10-01,4.34
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2001-01-01,4.65
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2001-04-01,5.21
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2001-07-01,5.52
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2001-10-01,6.28
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2002-01-01,7.78
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2002-04-01,6.19
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2002-07-01,6.18
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2002-10-01,5.48
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2003-01-01,5.83
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2003-04-01,5.96
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2003-07-01,5.57
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2003-10-01,5.95
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2004-01-01,5.47
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2004-04-01,5.27
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2004-07-01,4.47
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2004-10-01,4.65
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2005-01-01,4.7
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2005-04-01,4.26
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2005-07-01,4.34
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2005-10-01,6.07
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2006-01-01,3.18
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2006-04-01,3.44
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2006-07-01,3.83
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2006-10-01,3.69
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2007-01-01,4.02
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2007-04-01,3.73
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2007-07-01,3.9
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2007-10-01,4.31
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2008-01-01,4.77
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2008-04-01,5.26
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2008-07-01,5.77
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2008-10-01,6.52
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2009-01-01,7.69
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2009-04-01,9.31
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2009-07-01,10.22
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2009-10-01,10.54
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2010-01-01,10.51
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2010-04-01,10.43
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2010-07-01,8.77
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2010-10-01,7.91
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2011-01-01,6.93
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2011-04-01,5.31
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2011-07-01,5.85
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2011-10-01,4.63
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2012-01-01,4.24
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2012-04-01,3.95
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2012-07-01,3.93
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2012-10-01,3.84
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2013-01-01,3.7
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2013-04-01,3.47
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2013-07-01,3.37
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2013-10-01,3.37
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2014-01-01,3.24
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2014-04-01,3.31
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2014-07-01,3.07
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2014-10-01,3.01
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2015-01-01,2.94
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2015-04-01,2.92
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2015-07-01,2.94
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2015-10-01,2.93
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2016-01-01,3.04
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2016-04-01,3.02
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2016-07-01,3.05
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2016-10-01,3.49
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2017-01-01,3.46
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2017-04-01,3.51
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2017-07-01,3.58
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2017-10-01,3.69
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2018-01-01,3.66
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2018-04-01,3.61
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2018-07-01,3.65
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2018-10-01,3.66
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2019-01-01,3.7
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2019-04-01,3.67
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2019-07-01,3.68
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2019-10-01,3.77
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2020-01-01,3.75
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2020-04-01,3.84
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2020-07-01,3.51
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2020-10-01,2.68
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2021-01-01,2.84
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2021-04-01,2.42
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2021-07-01,1.76
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2021-10-01,1.63
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2022-01-01,1.74
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2022-04-01,1.89
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2022-07-01,2.05
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2022-10-01,2.5
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2023-01-01,2.88
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2023-04-01,3.26
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2023-07-01,3.7
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2023-10-01,4.17
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2024-01-01,4.43
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2024-04-01,4.59
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2024-07-01,4.64
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2024-10-01,4.56
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2025-01-01,4.46
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2025-04-01,4.21
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2025-07-01,4.15
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2025-10-01,4.07
+credit_card,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks",2026-01-01,3.84
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1985-01-01,0.82
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1985-04-01,0.97
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1985-07-01,1.15
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1985-10-01,1.28
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1986-01-01,1.35
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1986-04-01,1.42
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1986-07-01,1.49
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1986-10-01,1.49
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1987-01-01,1.47
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1987-04-01,1.47
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1987-07-01,1.43
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1987-10-01,1.49
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1988-01-01,1.45
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1988-04-01,1.47
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1988-07-01,1.52
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1988-10-01,1.46
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1989-01-01,1.57
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1989-04-01,1.55
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1989-07-01,1.54
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1989-10-01,1.64
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1990-01-01,1.65
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1990-04-01,1.72
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1990-07-01,1.83
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1990-10-01,1.97
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1991-01-01,2.2
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1991-04-01,2.33
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1991-07-01,2.4
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1991-10-01,2.28
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1992-01-01,2.39
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1992-04-01,2.27
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1992-07-01,2.1
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1992-10-01,2.07
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1993-01-01,1.84
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1993-04-01,1.82
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1993-07-01,1.72
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1993-10-01,1.56
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1994-01-01,1.49
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1994-04-01,1.42
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1994-07-01,1.41
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1994-10-01,1.47
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1995-01-01,1.44
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1995-04-01,1.63
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1995-07-01,1.82
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1995-10-01,1.99
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1996-01-01,2.14
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1996-04-01,2.26
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1996-07-01,2.33
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1996-10-01,2.4
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1997-01-01,2.56
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1997-04-01,2.77
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1997-07-01,2.79
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1997-10-01,2.68
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1998-01-01,2.63
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1998-04-01,2.64
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1998-07-01,2.57
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1998-10-01,2.5
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1999-01-01,2.4
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1999-04-01,2.12
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1999-07-01,2.26
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",1999-10-01,2.2
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2000-01-01,2.23
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2000-04-01,2.14
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2000-07-01,2.19
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2000-10-01,2.67
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2001-01-01,2.35
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2001-04-01,2.62
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2001-07-01,2.79
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2001-10-01,3.12
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2002-01-01,3.6
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2002-04-01,3.1
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2002-07-01,3.12
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2002-10-01,2.81
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2003-01-01,2.84
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2003-04-01,3.03
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2003-07-01,2.8
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2003-10-01,2.86
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2004-01-01,2.73
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2004-04-01,2.76
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2004-07-01,2.51
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2004-10-01,2.64
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2005-01-01,2.49
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2005-04-01,2.41
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2005-07-01,3.02
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2005-10-01,3.04
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2006-01-01,1.77
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2006-04-01,1.92
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2006-07-01,2.2
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2006-10-01,2.14
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2007-01-01,2.35
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2007-04-01,2.32
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2007-07-01,2.45
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2007-10-01,2.8
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2008-01-01,2.95
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2008-04-01,3.26
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2008-07-01,3.7
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2008-10-01,4.28
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2009-01-01,4.76
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2009-04-01,5.58
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2009-07-01,5.92
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2009-10-01,5.75
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2010-01-01,6.6
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2010-04-01,6.56
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2010-07-01,5.48
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2010-10-01,4.91
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2011-01-01,4.39
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2011-04-01,3.43
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2011-07-01,3.67
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2011-10-01,2.97
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2012-01-01,2.63
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2012-04-01,2.53
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2012-07-01,2.52
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2012-10-01,2.45
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2013-01-01,2.3
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2013-04-01,2.15
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2013-07-01,2.13
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2013-10-01,2.09
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2014-01-01,2
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2014-04-01,2
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2014-07-01,1.88
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2014-10-01,1.82
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2015-01-01,1.75
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2015-04-01,1.74
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2015-07-01,1.75
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2015-10-01,1.77
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2016-01-01,1.83
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2016-04-01,1.82
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2016-07-01,1.88
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2016-10-01,2.11
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2017-01-01,2.19
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2017-04-01,2.11
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2017-07-01,2.21
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2017-10-01,2.23
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2018-01-01,2.22
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2018-04-01,2.22
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2018-07-01,2.28
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2018-10-01,2.25
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2019-01-01,2.24
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2019-04-01,2.25
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2019-07-01,2.36
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2019-10-01,2.3
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2020-01-01,2.28
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2020-04-01,2.25
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2020-07-01,1.96
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2020-10-01,1.5
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2021-01-01,1.53
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2021-04-01,1.22
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2021-07-01,0.97
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2021-10-01,0.91
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2022-01-01,1
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2022-04-01,1.09
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2022-07-01,1.32
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2022-10-01,1.63
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2023-01-01,1.77
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2023-04-01,2.08
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2023-07-01,2.39
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2023-10-01,2.63
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2024-01-01,2.8
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2024-04-01,2.93
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2024-07-01,3
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2024-10-01,2.97
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2025-01-01,3
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2025-04-01,2.88
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2025-07-01,2.89
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2025-10-01,2.8
+consumer_other,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)",2026-01-01,2.64
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1991-01-01,0.2
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1991-04-01,0.18
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1991-07-01,0.19
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1991-10-01,0.2
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1992-01-01,0.2
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1992-04-01,0.2
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1992-07-01,0.25
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1992-10-01,0.26
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1993-01-01,0.2
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1993-04-01,0.23
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1993-07-01,0.19
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1993-10-01,0.17
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1994-01-01,0.17
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1994-04-01,0.17
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1994-07-01,0.12
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1994-10-01,0.15
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1995-01-01,0.13
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1995-04-01,0.11
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1995-07-01,0.12
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1995-10-01,0.11
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1996-01-01,0.11
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1996-04-01,0.09
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1996-07-01,0.09
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1996-10-01,0.08
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1997-01-01,0.09
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1997-04-01,0.1
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1997-07-01,0.08
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1997-10-01,0.08
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1998-01-01,0.08
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1998-04-01,0.08
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1998-07-01,0.07
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1998-10-01,0.07
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1999-01-01,0.09
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1999-04-01,0.11
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1999-07-01,0.13
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",1999-10-01,0.13
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2000-01-01,0.12
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2000-04-01,0.11
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2000-07-01,0.11
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2000-10-01,0.13
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2001-01-01,0.14
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2001-04-01,0.16
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2001-07-01,0.45
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2001-10-01,0.19
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2002-01-01,0.16
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2002-04-01,0.17
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2002-07-01,0.15
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2002-10-01,0.14
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2003-01-01,0.15
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2003-04-01,0.15
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2003-07-01,0.13
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2003-10-01,0.34
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2004-01-01,0.12
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2004-04-01,0.1
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2004-07-01,0.09
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2004-10-01,0.09
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2005-01-01,0.07
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2005-04-01,0.07
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2005-07-01,0.08
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2005-10-01,0.08
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2006-01-01,0.08
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2006-04-01,0.08
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2006-07-01,0.11
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2006-10-01,0.13
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2007-01-01,0.14
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2007-04-01,0.17
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2007-07-01,0.26
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2007-10-01,0.48
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2008-01-01,0.84
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2008-04-01,1.16
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2008-07-01,1.83
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2008-10-01,1.66
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2009-01-01,1.8
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2009-04-01,2.3
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2009-07-01,2.43
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2009-10-01,2.8
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2010-01-01,2.43
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2010-04-01,2.12
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2010-07-01,1.91
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2010-10-01,1.99
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2011-01-01,1.69
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2011-04-01,1.66
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2011-07-01,1.52
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2011-10-01,1.4
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2012-01-01,1.36
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2012-04-01,1.23
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2012-07-01,1.75
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2012-10-01,1.07
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2013-01-01,0.88
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2013-04-01,0.75
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2013-07-01,0.48
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2013-10-01,0.48
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2014-01-01,0.35
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2014-04-01,0.29
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2014-07-01,0.27
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2014-10-01,0.26
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2015-01-01,0.26
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2015-04-01,0.22
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2015-07-01,0.15
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2015-10-01,0.2
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2016-01-01,0.12
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2016-04-01,0.12
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2016-07-01,0.1
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2016-10-01,0.07
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2017-01-01,0.05
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2017-04-01,0.05
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2017-07-01,0.04
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2017-10-01,0.02
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2018-01-01,0.02
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2018-04-01,0
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2018-07-01,-0.02
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2018-10-01,0
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2019-01-01,0
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2019-04-01,-0.02
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2019-07-01,-0.04
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2019-10-01,0.01
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2020-01-01,-0.03
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2020-04-01,0
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2020-07-01,0
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2020-10-01,-0.03
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2021-01-01,-0.04
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2021-04-01,-0.04
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2021-07-01,-0.04
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2021-10-01,-0.02
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2022-01-01,-0.03
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2022-04-01,-0.02
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2022-07-01,-0.02
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2022-10-01,-0.02
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2023-01-01,-0.01
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2023-04-01,0.01
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2023-07-01,0
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2023-10-01,0
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2024-01-01,0
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2024-04-01,-0.01
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2024-07-01,-0.01
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2024-10-01,0
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2025-01-01,0
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2025-04-01,0
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2025-07-01,0
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2025-10-01,0
+mortgage,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks",2026-01-01,0

@@ -1,0 +1,9 @@
+channel,value,unit,source
+gse_gfee_current,65.2,bps,"FHFA Single-Family Guarantee Fees Report, 2024 average across Fannie Mae/Freddie Mac acquisitions"
+gse_implicit_subsidy_current,10,bps,"CBO: raising the g-fee by ~10bps would eliminate most of the GSEs' remaining federal subsidy (post-conservatorship, fair-value pricing)"
+gse_implicit_subsidy_precrisis,25,bps,CBO pre-2008 estimate of the pass-through benefit to conforming borrowers from the (then fully implicit) GSE guarantee; contemporary range cited as 20-50bps
+mid_revenue_cost_current,25.5,$ billion/yr,"JCT/CRS estimate of mortgage interest deduction's federal revenue cost, 2024-2025 (current law under OBBBA)"
+mid_itemizer_share_2026,14.2,% of filers,Tax Foundation estimate of the share of filers itemizing in 2026 under the One Big Beautiful Bill Act
+representative_marginal_tax_rate,24,%,Illustrative marginal federal bracket for a typical itemizing homeowner (itemizers skew toward higher incomes)
+auto_loan_deduction_cap,10000,$/yr,"OBBBA (2025) new above-the-line deduction for interest on loans for new, US-assembled personal vehicles, tax years 2025-2028 (IRS/Treasury guidance)"
+auto_loan_marginal_tax_rate,22,%,Illustrative marginal federal bracket for a representative new-car buyer under the deduction's MAGI phase-out ($100k single / $200k joint)

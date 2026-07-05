@@ -1,0 +1,226 @@
+---
+title: "The Just Rate"
+subtitle: "Usury, the tituli extrinseci, and a quantification of licit interest from the Digest to the credit card statement"
+author: "Just Interest Analysis"
+date: today
+---
+
+```{r setup}
+#| message: false
+#| warning: false
+library(tidyverse)
+library(kableExtra)
+options(scipen = 999)
+
+source("scripts/build_data.R")
+source("scripts/quantify_just_rate.R")
+
+nice_table <- function(df, col.names, wrap_cols = NULL) {
+  k <- df |>
+    knitr::kable(col.names = col.names) |>
+    kable_styling(bootstrap_options = c("striped", "hover", "condensed"),
+                  full_width = TRUE, font_size = 13)
+  if (!is.null(wrap_cols)) {
+    for (col in wrap_cols) k <- column_spec(k, col, width = "34%")
+  }
+  k
+}
+```
+
+## 1. The theological framework
+
+### 1.1 The *mutuum* and the sin of usury
+
+Classical Catholic moral theology locates usury in one specific contract: the **mutuum**, a loan of a *fungible* good (money, grain, oil) whose ownership passes entirely to the borrower. Because ownership transfers, the lender cannot claim rent on "his" money the way a landlord rents out a farm he still owns — the money is now the borrower's. The only thing owed back is the same *quantity*. Aquinas frames this in *Summa Theologiae* II-II q.78: to charge for the *use* of money lent as a mutuum is to sell the same thing twice — once as the principal, once as its "use" — when for a fungible, consumable good, use and ownership cannot be separated the way they can for a house or a field.
+
+Benedict XIV's 1745 encyclical *Vix Pervenit* is the clearest and latest magisterial restatement of the principle, and is unusually blunt about closing off mitigating arguments:
+
+> "The law governing loans consists necessarily in the equality of what is given and returned; once the equality has been established, whoever demands more than that violates the terms of the loan."
+
+> "One cannot condone the sin of usury by arguing that the gain is not great or excessive, but rather moderate or small; neither can it be condoned by arguing that the borrower is rich; nor even by arguing that the money borrowed is not left idle, but is spent usefully."
+
+Note what this rules out: usury is not defined by the *rate* being high, nor by the borrower's ability to pay, nor by what the borrower does with the money. It is a claim about the *contract form* — a pure mutuum with anything demanded back beyond principal is usurious, full stop, regardless of the number.
+
+### 1.2 The *tituli extrinseci* — how a return above principal can still be licit
+
+*Vix Pervenit* immediately qualifies this by naming a second category — contracts and circumstances "not at all intrinsic to the loan contract" that can licitly justify an additional payment "running parallel" to it:
+
+> "By these remarks, however, We do not deny that at times together with the loan contract certain other titles — which are not at all intrinsic to the contract — may run parallel with it. From these other titles, entirely just and legitimate reasons arise to demand something over and above the amount due on the contract."
+
+The scholastics (systematized above all by the **School of Salamanca** — Domingo de Soto, Luis de Molina, Leonardus Lessius) organized these into four recognized *tituli*:
+
+| Titulus | What it compensates | Modern analogue |
+|---|---|---|
+| **Damnum emergens** | A loss the lender actually incurs by lending (e.g. forced to sell an asset at a bad moment) | Operating / origination cost |
+| **Lucrum cessans** | Profit the lender forgoes by not deploying the money elsewhere | Opportunity cost of capital |
+| **Periculum sortis** | Risk that the principal itself is never repaid | Default / credit risk premium |
+| **Poena conventionalis** | A pre-agreed penalty for late repayment | Late fee / penalty rate |
+
+Of these, *lucrum cessans* did the most theoretical work. Molina and Lessius argued that a professional moneylender who stands ready to lend to all comers has, in effect, a standing opportunity cost across his whole portfolio — Lessius's own formulation is that "in order to lend indiscriminately to those coming by, you abstain from business and... undergo the loss of the profit which would come from this." Molina treated rates up to roughly **12%** as reasonable in the commercial conditions of 16th-century Spain once opportunity cost and hazard were both counted. This is also why *contracts other than the mutuum* — **census** (a rent-charge secured on real property, ratified as distinct from usury in Pius V's 1569 bull *Cum onus*, so long as it was secured by immovable property rather than a personal guarantee) and **societas** (equity-like risk partnership) — were never usurious in the first place: ownership of a fungible good was never transferred the way it is in a mutuum.
+
+## 2. A two-thousand-year empirical record
+
+Rather than treat the tituli as pure abstraction, it's possible to line up the actual numeric rates that Roman law, canon law, and post-Reformation civil statute treated as licit or as ceilings, across two millennia. Every figure below is a documented historical rate, not an interpolation.
+
+```{r historical-table}
+#| echo: false
+historical_rates |>
+  filter(!is.na(rate_pct)) |>
+  arrange(year) |>
+  select(year, regime, label, rate_pct, risk_class) |>
+  nice_table(col.names = c("Year", "Regime", "Benchmark", "Rate (%)", "Risk class"))
+```
+
+```{r historical-plot}
+#| echo: false
+#| fig-cap: "Two millennia of documented licit-rate benchmarks, colored by the implicit risk class the rate was attached to. Safe/secured rates cluster near 5%; risk- or business-class rates run 8-12%; England's statutory ceiling ratchets down for two centuries."
+historical_rates |>
+  filter(!is.na(rate_pct)) |>
+  mutate(risk_class = fct_relevel(risk_class,
+    "safe", "secured", "moderate", "general", "legal_ceiling", "business", "high_risk")) |>
+  ggplot(aes(x = year, y = rate_pct, color = risk_class)) +
+  geom_point(size = 3) +
+  geom_line(data = ~ filter(.x, regime == "England (statute)"),
+            aes(group = 1), color = "grey40", linetype = "dashed") +
+  scale_x_continuous(breaks = seq(-100, 1750, by = 250)) +
+  labs(x = NULL, y = "Rate (%)", color = "Risk class",
+       title = "Licit / statutory interest-rate benchmarks, 50 BC - 1745 AD") +
+  theme_minimal(base_size = 12) +
+  theme(legend.position = "bottom")
+```
+
+Three patterns stand out:
+
+1. **A recurring ~5% "safe" floor.** Justinian's rate for "distinguished persons and farmers" (4%), the *monti di pietà*'s cost-recovery floor (5%), Eck's defended licit rate (5%), and England's eventual long-run resting ceiling (5%, from 1714 to the 1854 repeal) all converge on the same number, across completely independent legal systems separated by a thousand years. This is close to what a pure *lucrum cessans* rate — the return on the safest available alternative use of capital, with minimal risk or admin cost added — looked like across most of pre-modern history.
+2. **A risk-graduated spread on top of that floor.** Justinian's own code is explicit about this: 4% for the safest class of borrower, 6% for ordinary non-business loans, 8% for business loans, and 12% for maritime loans — the riskiest category in the ancient world, where losing the ship meant losing the principal entirely. That 4-to-12 spread is a *periculum sortis* premium, quantified by statute in 533 AD.
+3. **A cost-recovery rate that is explicitly *not* profit.** The *monti di pietà*, founded from 1467 and approved at the Fifth Lateran Council in 1515 specifically *because* they charged just enough (5-7.5%) to cover their own operating costs against pawnbrokers charging 20-40%+, is the *damnum emergens* titulus in its purest applied form — a Church-sanctioned institution built to demonstrate that non-profit, cost-covering interest is not usury.
+
+This pattern is also consistent with the long-run macro-financial literature. Paul Schmelzing's Bank of England study *"Eight Centuries of Global Real Interest Rates... 1311–2018"* reconstructs a continuous global real-rate series and finds a secular decline of roughly **0.6–1.6 basis points per year** sustained since the late Middle Ages, with the real-rate-minus-growth spread averaging **around 2.5%** over five centuries. The pre-modern "safe" benchmarks documented above (4-5%) sit comfortably within that long-run average once a modest *lucrum cessans* return over growth is added back — i.e., the scholastic "safe rate" and the modern econometric reconstruction of the actual safe real rate are not far apart.
+
+## 3. Quantifying a licit rate today
+
+Take the four-part tituli decomposition literally and translate it into a formula for the nominal rate a lender may licitly charge:
+
+$$
+r_{\text{just}} \;=\; \underbrace{\pi^e}_{\text{inflation}} \;+\; \underbrace{r_f}_{\text{lucrum cessans}} \;+\; \underbrace{c}_{\text{damnum emergens}} \;+\; \underbrace{\rho}_{\text{periculum sortis}}
+$$
+
+Inflation compensation is not itself one of the four tituli — a medieval theologian lending stable-value coin didn't need it — but it is required to translate a *real* just return into the *nominal* rate a modern, inflation-indexed monetary system actually quotes loans in.
+
+```{r just-rate-fn}
+#| echo: false
+just_rate
+```
+
+The inflation and risk-free components are current market prices (TIPS curve). The risk premium, though, is where a first pass at this kind of exercise is tempted to just guess — "informed by credit spreads" is doing a lot of work if it isn't tied to an actual loss rate. Here it's computed instead of assumed: `scripts/fetch_fred_chargeoffs.R` pulls the Federal Reserve's actual net charge-off rate by loan type (credit cards, "other consumer" loans as an auto proxy, and single-family mortgages) directly from FRED, averages it over 2000-2026 to get a through-the-cycle figure (so it isn't distorted by today's near-zero mortgage losses or last year's elevated card losses), and converts that into the spread a lender needs just to break even on expected losses: $s = CO / (1 - CO)$. That's a pure actuarial floor — real-world spreads typically run somewhat higher once a capital charge for *unexpected* loss is added — so treat these risk premiums as lower bounds, not full market-clearing estimates.
+
+Calibrating each component to current, cited market data (see [Appendix](#appendix-data-sources)):
+
+```{r modern-benchmarks}
+#| echo: false
+modern |>
+  nice_table(col.names = c("Component", "Value (%)", "Source"), wrap_cols = 3)
+```
+
+Applying the formula to three real loan products — varying only the risk premium, since inflation, the risk-free rate, and administrative cost are common to any US-dollar consumer loan — and comparing against actual quoted market APRs:
+
+```{r comparison-table}
+#| echo: false
+products |>
+  select(product, just_nominal_rate_pct, apr_pct, gap_pct) |>
+  mutate(across(where(is.numeric), \(x) round(x, 2))) |>
+  nice_table(col.names = c("Product", "Tituli-justified rate (%)", "Actual market APR (%)", "Gap (pp)"))
+```
+
+```{r comparison-plot}
+#| echo: false
+#| fig-cap: "Tituli-justified rate vs. actual quoted market APR, by product. Mortgage and prime auto lending sit at or below what the classical decomposition would justify; unsecured revolving credit card debt sits well above it."
+products |>
+  select(product, just_nominal_rate_pct, apr_pct) |>
+  pivot_longer(-product, names_to = "type", values_to = "rate") |>
+  mutate(type = recode(type,
+    just_nominal_rate_pct = "Tituli-justified rate",
+    apr_pct = "Actual market APR")) |>
+  ggplot(aes(x = fct_reorder(product, rate), y = rate, fill = type)) +
+  geom_col(position = "dodge") +
+  coord_flip() +
+  labs(x = NULL, y = "Annual rate (%)", fill = NULL,
+       title = "Just rate vs. actual APR, 2026") +
+  theme_minimal(base_size = 12) +
+  theme(legend.position = "bottom")
+```
+
+The result is a sharp split, and using actual loss data instead of a guessed spread makes it sharper, not softer. **Mortgages price almost exactly at the tituli-justified rate** (a 0.31pp gap, on realized 25-year-average mortgage charge-offs of well under half a percent) — about as clean a validation of the decomposition as this kind of illustrative exercise is going to produce. **Prime auto loans price noticeably below** the justified rate (-2.15pp) — though this uses "other consumer loans" as an imperfect proxy for auto risk specifically (FRED has no bank-reported auto-only charge-off series), which likely *overstates* true auto risk by blending in higher-loss unsecured personal loans, so the real gap for auto is probably still more negative than shown. **Unsecured revolving credit card debt prices nearly 10 percentage points *above* the justified rate** (9.95pp) — using the average net charge-off rate credit card issuers have actually realized since 2000, not an assumption. That's the modern, quantified analogue of what the scholastics would have called the usurious residual — the portion of the rate that can't be traced back to any of the four legitimate tituli — and it's larger, not smaller, once the risk premium is grounded in realized loss data rather than a plausible-sounding guess.
+
+## 4. Is the government funding the negative gap?
+
+Mortgages and prime auto loans came out *below* the tituli-justified rate. A natural question: is that gap real market efficiency, or is some third party quietly picking up part of the tab? For mortgages specifically there are two distinct, well-documented government channels that could do this — a credit-guarantee channel that would show up directly in the quoted APR, and a tax channel that wouldn't touch the quoted APR at all but would lower the after-tax cost of borrowing. They turn out to matter very differently.
+
+```{r gov-setup}
+#| echo: false
+#| message: false
+source("scripts/quantify_government_gap.R")
+```
+
+### 4.1 The GSE credit guarantee (shows up in the quoted rate)
+
+Fannie Mae and Freddie Mac charge an explicit guarantee fee (g-fee, ~65bps in 2024) to insure mortgage credit risk for investors — which is already priced into the market APR above, so it isn't a hidden subsidy by itself. The question is whether that fee is priced *below* what a purely private insurer, with no implicit taxpayer backstop, would charge for the same risk. CBO's own analysis suggests that gap has shrunk enormously since the GSEs were pushed toward fair-value pricing under conservatorship: today, CBO estimates raising the g-fee by roughly another 10bps would eliminate most of the remaining subsidy, versus a 20-50bps pass-through benefit it estimated in the pre-2008, fully-implicit-guarantee era.
+
+```{r gse-table}
+#| echo: false
+guarantee_scenarios |>
+  mutate(across(where(is.numeric), \(x) round(x, 2))) |>
+  nice_table(col.names = c("Scenario", "Rate (%)", "Gap to tituli-justified rate (pp)"), wrap_cols = 1)
+```
+
+Once the risk premium is grounded in realized mortgage losses rather than guessed, the gap to close is small to begin with (-0.31pp) — and the GSE channel now accounts for a meaningful share of it: today's small residual subsidy narrows it to -0.21pp, and the larger pre-crisis-era subsidy would close most of the rest (-0.06pp). **The GSE channel is a real, if modest, part of the story for mortgages** — not because it's large, but because the underlying gap it needs to explain turned out to be small once risk was priced correctly.
+
+### 4.2 The mortgage interest deduction (doesn't touch the quoted rate — touches who actually pays it)
+
+The mortgage interest deduction (MID) works completely differently: it costs the federal government about $25-26 billion a year in foregone revenue (JCT/CRS, current law under the One Big Beautiful Bill Act), but it never appears in the APR a borrower is quoted. It only lowers the after-tax cost of that same APR, and only for the minority of filers who itemize — about 14% of returns in 2026, down from 31% before the 2017 TCJA nearly doubled the standard deduction. For a representative itemizer in a 24% marginal bracket:
+
+```{r tax-table}
+#| echo: false
+tax_scenarios |>
+  mutate(across(where(is.numeric), \(x) round(x, 2))) |>
+  nice_table(col.names = c("Scenario", "Rate (%)", "Gap to tituli-justified rate (pp)"), wrap_cols = 1)
+```
+
+For that itemizing minority, the effective after-tax rate (4.92%) sits **1.86 percentage points below** the tituli-justified rate — a materially larger gap than anything the GSE channel produces, funded by general federal revenue rather than priced into the loan itself. The other 86% of mortgage holders, who take the standard deduction, get none of this and pay the full pre-tax rate. So to directly answer the question: **yes, but narrowly and unevenly** — government participation in the mortgage "gap" runs almost entirely through the tax code rather than through credit guarantees today, and it's concentrated on the roughly one-in-seven borrowers who itemize (who skew toward higher income and larger loan balances), not spread across all mortgage holders.
+
+### 4.3 The auto-loan gap: now partly a tax story too, plus a private one
+
+Auto loans show a larger below-justified gap (-2.15pp — though as noted above, this uses an imperfect risk proxy that likely overstates true auto risk, so treat this figure as conservative). This section originally said auto loan interest carries no tax benefit at all — that's now out of date. The One Big Beautiful Bill Act (OBBBA, signed July 2025) created a new **above-the-line** deduction for interest on loans used to buy new, US-assembled personal vehicles, for tax years 2025-2028: up to $10,000/year, available even to standard-deduction filers, phasing out above $100k MAGI (single) / $200k (joint). Unlike the mortgage interest deduction, this doesn't require itemizing, so its reach among new-car buyers is much broader than MID's ~14% of filers — though it's narrower than MID in another way, since it excludes used vehicles, non-US-assembled vehicles, and commercial use entirely.
+
+```{r auto-tax-table}
+#| echo: false
+auto_tax_scenarios |>
+  mutate(across(where(is.numeric), \(x) round(x, 2))) |>
+  nice_table(col.names = c("Scenario", "Rate (%)", "Gap to tituli-justified rate (pp)"), wrap_cols = 1)
+```
+
+For an income-eligible buyer of a new, US-assembled vehicle, this adds another ~1.5pp to the gap on top of whatever the market rate already reflects (-2.15pp -> roughly -3.67pp after-tax) — structurally the same story as the mortgage deduction: a federal tax subsidy that doesn't touch the quoted APR but does lower what a specific, eligible subset of borrowers actually pays.
+
+Layered on top of that tax channel is the older, private explanation: manufacturer subvention. Captive lenders held 53.6% of new-vehicle financing in Q1 2026, and automakers routinely buy down loan rates (down to 0% on some models) as a sales incentive, cross-subsidized through the vehicle's own price rather than through taxpayers. That subsidy has been shrinking — 0% APR offers fell below 1% of deals in early 2026 for the first time since 2004, as tariff-driven cost pressure squeezed manufacturer incentive budgets. So the auto gap, unlike the mortgage gap, is a mix of a (new, narrow) federal tax subsidy and an older private manufacturer subsidy, not a credit-guarantee story — there's no GSE-equivalent for auto debt.
+
+Credit cards, by contrast, benefit from none of this — no GSE-equivalent, no interest deductibility, no manufacturer subvention — which is part of why their gap above the tituli-justified rate is the cleanest of the three: an unsubsidized market outcome, not a policy artifact.
+
+## 5. Caveats
+
+- This is not a reconstruction of Schmelzing's actual multi-century dataset (which required data-file access this analysis did not have); the historical rates used here are individually documented benchmark points from primary/secondary sources, not a continuous time series.
+- The risk premium (periculum sortis) is computed from actual FRED charge-off data, not assumed — but it's a pure expected-loss breakeven, not a full market-clearing spread, and real lenders also price for unexpected loss/capital cost on top of it, so treat these as lower bounds. The "prime auto" figure specifically uses FRED's "other consumer loans" series as a proxy, since no bank-reported auto-only charge-off series exists publicly; that series blends in higher-loss unsecured personal loans and so likely overstates true prime-auto risk. The administrative-cost (damnum emergens) figure is still an illustrative estimate, not yet replaced with primary bank cost-accounting data.
+- The GSE subsidy and MID figures are national, order-of-magnitude estimates (CBO/JCT/Tax Foundation) applied to a single representative borrower; actual pass-through and tax benefit vary by loan, income, and state.
+- Applying a 18th-century magisterial framework to 21st-century consumer credit products is this analysis's own extension, not settled Church teaching about specific numbers — *Vix Pervenit* condemns a contract *form*, not a rate table.
+
+## Appendix: data sources {#appendix-data-sources}
+
+```{r appendix}
+#| echo: false
+bind_rows(
+  historical_rates |> transmute(item = paste(year, label), source),
+  modern |> transmute(item = component, source),
+  market |> transmute(item = product, source),
+  gov |> transmute(item = channel, source)
+) |>
+  nice_table(col.names = c("Item", "Source"), wrap_cols = 2)
+```

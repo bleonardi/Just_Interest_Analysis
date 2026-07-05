@@ -1,0 +1,4 @@
+scenario,rate_pct,gap_to_just_pct
+"Actual market APR (today, with GSE backing)",6.47,-0.3099999999999996
+"Counterfactual: no GSE subsidy (current, ~10bps)",6.569999999999999,-0.20999999999999996
+"Counterfactual: no GSE subsidy (pre-crisis level, ~25bps)",6.72,-0.05999999999999961

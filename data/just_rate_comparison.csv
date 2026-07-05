@@ -1,0 +1,4 @@
+product,risk_premium_component,just_nominal_rate_pct,apr_pct,source,gap_pct
+30yr fixed mortgage,risk_premium_secured_mortgage,6.779999999999999,6.47,"Freddie Mac PMMS, week of June 25 2026",-0.3099999999999996
+New auto loan (avg),risk_premium_prime_auto,9.07,6.92,"Bankrate weekly survey, 60-month new car loan, 2026",-2.1500000000000004
+Credit card (avg account),risk_premium_unsecured_revolving,11.05,21,"Federal Reserve G.19, Q1 2026 average APR across all accounts",9.95

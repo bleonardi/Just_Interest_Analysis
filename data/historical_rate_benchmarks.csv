@@ -1,0 +1,16 @@
+year,regime,label,rate_pct,risk_class,source
+-50,Roman Republic,Centesima usura (Senate cap),12,general,"Senate decree, 50 BC, capping the pre-existing centesima usura"
+533,Byzantine (Justinian),Distinguished persons / farmers,4,safe,Codex Justinianus 4.32.26
+533,Byzantine (Justinian),Non-business loans,6,moderate,Codex Justinianus 4.32.26
+533,Byzantine (Justinian),Business loans,8,business,Codex Justinianus 4.32.26
+533,Byzantine (Justinian),Maritime loans (foenus nauticum),12,high_risk,Codex Justinianus 4.32.26
+1467,Papal States,"Monte di Pieta (Perugia), floor",5,secured,"First monte di pieta, Perugia 1467; Vatican-sanctioned cost-recovery lending"
+1515,Catholic Church,Monte di Pieta ceiling (Lateran V),7.5,secured,"Fifth Lateran Council, Inter Multiplices (Leo X, 1515), approving monti di pieta"
+1515,Catholic theology,Eck's licit rate,5,safe,"Johann Eck, De Contractu Quinque de Centum (1515)"
+1545,England (statute),Statutory ceiling,10,legal_ceiling,"Act Against Usury, 1545 (Henry VIII)"
+1571,England (statute),Statutory ceiling,10,legal_ceiling,"Act Against Usury, 1571 (Elizabeth I, revived 1545 statute)"
+1600,School of Salamanca,Molina's reasonable ceiling,12,business,"Luis de Molina, De Iustitia et Iure, on lucrum cessans-justified rates"
+1624,England (statute),Statutory ceiling,8,legal_ceiling,"Act against Usury, 1624"
+1651,England (statute),Statutory ceiling,6,legal_ceiling,"Usury reduction, 1651 (ratified 1660)"
+1714,England (statute),Statutory ceiling,5,legal_ceiling,"Usury reduction, 1713/14 - held until 1854 repeal"
+1745,Catholic Church,Vix Pervenit reaffirmation,NA,doctrinal,"Benedict XIV, Vix Pervenit - reaffirms mutuum principle, allows tituli extrinseci"

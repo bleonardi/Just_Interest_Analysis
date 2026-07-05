@@ -1,0 +1,9 @@
+component,value_pct,source
+expected_inflation,2.2,"10-Year TIPS breakeven inflation, June 30 2026 - the market's forward-looking expectation, consistent with pricing off the same TIPS curve as the risk-free rate below"
+expected_inflation_trailing_cpi,4.2,"US CPI-U, all items, trailing 12-month, May 2026 (BLS) - backward-looking reference only, not used in the just-rate calc"
+expected_inflation_core_cpi,2.82,"US CPI-U core (ex food/energy), trailing 12-month, May 2026 (BLS) - reference only"
+real_risk_free_rate,2.15,"10-Year Treasury Inflation-Protected Security (TIPS) yield, close June 30 2026 (FRED DFII10)"
+admin_cost_damnum_emergens,2,"Illustrative consumer-lending operating-cost estimate (underwriting, servicing, collections overhead) -- not yet replaced with primary cost data"
+risk_premium_secured_mortgage,0.43,"Computed from FRED CORSFRMACBS (Fed charge-off/delinquency release): expected-loss breakeven premium = avg net charge-off rate since 2000 (0.43%, through-cycle) / (1 - that rate)"
+risk_premium_prime_auto,2.72,"Computed from FRED CORCACBS, Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs). Avg net charge-off since 2000: 2.65%"
+risk_premium_unsecured_revolving,4.7,"Computed from FRED CORCCACBS: expected-loss breakeven premium = avg net charge-off rate since 2000 (4.49%, through-cycle) / (1 - that rate)"

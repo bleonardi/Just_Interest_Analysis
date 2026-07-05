@@ -1,0 +1,4 @@
+loan_type,avg_charge_off_pct,latest_charge_off_pct,latest_date,risk_premium_pct,fred_id,note
+consumer_other,2.652190476190476,2.64,2026-01-01,2.7244480272992666,CORCACBS,"Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs)"
+credit_card,4.491333333333333,3.84,2026-01-01,4.702540083622429,CORCCACBS,"Charge-Off Rate on Credit Card Loans, All Commercial Banks"
+mortgage,0.42571428571428577,0,2026-01-01,0.427534360563542,CORSFRMACBS,"Charge-Off Rate on Single Family Residential Mortgages, All Commercial Banks"

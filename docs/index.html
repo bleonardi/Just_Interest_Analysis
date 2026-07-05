@@ -1,0 +1,1285 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.27">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Just Interest Analysis">
+<meta name="dcterms.date" content="2026-07-05">
+
+<title>The Just Rate</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-8b4baf804e461d9b72633f0de59a0cac.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-8bb0a6558faae8fa55b51b26744f3a88.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script src="site_libs/kePrint-0.0.1/kePrint.js"></script>
+<link href="site_libs/lightable-0.0.1/lightable.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">The Just Rate</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="./index.html" aria-current="page"> 
+<span class="menu-text">Analysis</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#the-theological-framework" id="toc-the-theological-framework" class="nav-link active" data-scroll-target="#the-theological-framework">1. The theological framework</a>
+  <ul class="collapse">
+  <li><a href="#the-mutuum-and-the-sin-of-usury" id="toc-the-mutuum-and-the-sin-of-usury" class="nav-link" data-scroll-target="#the-mutuum-and-the-sin-of-usury">1.1 The <em>mutuum</em> and the sin of usury</a></li>
+  <li><a href="#the-tituli-extrinseci-how-a-return-above-principal-can-still-be-licit" id="toc-the-tituli-extrinseci-how-a-return-above-principal-can-still-be-licit" class="nav-link" data-scroll-target="#the-tituli-extrinseci-how-a-return-above-principal-can-still-be-licit">1.2 The <em>tituli extrinseci</em> — how a return above principal can still be licit</a></li>
+  </ul></li>
+  <li><a href="#a-two-thousand-year-empirical-record" id="toc-a-two-thousand-year-empirical-record" class="nav-link" data-scroll-target="#a-two-thousand-year-empirical-record">2. A two-thousand-year empirical record</a></li>
+  <li><a href="#quantifying-a-licit-rate-today" id="toc-quantifying-a-licit-rate-today" class="nav-link" data-scroll-target="#quantifying-a-licit-rate-today">3. Quantifying a licit rate today</a></li>
+  <li><a href="#is-the-government-funding-the-negative-gap" id="toc-is-the-government-funding-the-negative-gap" class="nav-link" data-scroll-target="#is-the-government-funding-the-negative-gap">4. Is the government funding the negative gap?</a>
+  <ul class="collapse">
+  <li><a href="#the-gse-credit-guarantee-shows-up-in-the-quoted-rate" id="toc-the-gse-credit-guarantee-shows-up-in-the-quoted-rate" class="nav-link" data-scroll-target="#the-gse-credit-guarantee-shows-up-in-the-quoted-rate">4.1 The GSE credit guarantee (shows up in the quoted rate)</a></li>
+  <li><a href="#the-mortgage-interest-deduction-doesnt-touch-the-quoted-rate-touches-who-actually-pays-it" id="toc-the-mortgage-interest-deduction-doesnt-touch-the-quoted-rate-touches-who-actually-pays-it" class="nav-link" data-scroll-target="#the-mortgage-interest-deduction-doesnt-touch-the-quoted-rate-touches-who-actually-pays-it">4.2 The mortgage interest deduction (doesn’t touch the quoted rate — touches who actually pays it)</a></li>
+  <li><a href="#the-auto-loan-gap-now-partly-a-tax-story-too-plus-a-private-one" id="toc-the-auto-loan-gap-now-partly-a-tax-story-too-plus-a-private-one" class="nav-link" data-scroll-target="#the-auto-loan-gap-now-partly-a-tax-story-too-plus-a-private-one">4.3 The auto-loan gap: now partly a tax story too, plus a private one</a></li>
+  </ul></li>
+  <li><a href="#caveats" id="toc-caveats" class="nav-link" data-scroll-target="#caveats">5. Caveats</a></li>
+  <li><a href="#appendix-data-sources" id="toc-appendix-data-sources" class="nav-link" data-scroll-target="#appendix-data-sources">Appendix: data sources</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">The Just Rate</h1>
+<p class="subtitle lead">Usury, the tituli extrinseci, and a quantification of licit interest from the Digest to the credit card statement</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Just Interest Analysis </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">July 5, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(kableExtra)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">scipen =</span> <span class="dv">999</span>)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="fu">source</span>(<span class="st">"scripts/build_data.R"</span>)</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="fu">source</span>(<span class="st">"scripts/quantify_just_rate.R"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 3 x 6
+  product    risk_premium_component just_nominal_rate_pct apr_pct source gap_pct
+  &lt;chr&gt;      &lt;chr&gt;                                  &lt;dbl&gt;   &lt;dbl&gt; &lt;chr&gt;    &lt;dbl&gt;
+1 30yr fixe~ risk_premium_secured_~                  6.78    6.47 Fredd~  -0.310
+2 New auto ~ risk_premium_prime_au~                  9.07    6.92 Bankr~  -2.15 
+3 Credit ca~ risk_premium_unsecure~                 11.0    21    Feder~   9.95 </code></pre>
+</div>
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>nice_table <span class="ot">&lt;-</span> <span class="cf">function</span>(df, col.names, <span class="at">wrap_cols =</span> <span class="cn">NULL</span>) {</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  k <span class="ot">&lt;-</span> df <span class="sc">|&gt;</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>    knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="at">col.names =</span> col.names) <span class="sc">|&gt;</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">kable_styling</span>(<span class="at">bootstrap_options =</span> <span class="fu">c</span>(<span class="st">"striped"</span>, <span class="st">"hover"</span>, <span class="st">"condensed"</span>),</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>                  <span class="at">full_width =</span> <span class="cn">TRUE</span>, <span class="at">font_size =</span> <span class="dv">13</span>)</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (<span class="sc">!</span><span class="fu">is.null</span>(wrap_cols)) {</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> (col <span class="cf">in</span> wrap_cols) k <span class="ot">&lt;-</span> <span class="fu">column_spec</span>(k, col, <span class="at">width =</span> <span class="st">"34%"</span>)</span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>  k</span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<section id="the-theological-framework" class="level2">
+<h2 class="anchored" data-anchor-id="the-theological-framework">1. The theological framework</h2>
+<section id="the-mutuum-and-the-sin-of-usury" class="level3">
+<h3 class="anchored" data-anchor-id="the-mutuum-and-the-sin-of-usury">1.1 The <em>mutuum</em> and the sin of usury</h3>
+<p>Classical Catholic moral theology locates usury in one specific contract: the <strong>mutuum</strong>, a loan of a <em>fungible</em> good (money, grain, oil) whose ownership passes entirely to the borrower. Because ownership transfers, the lender cannot claim rent on “his” money the way a landlord rents out a farm he still owns — the money is now the borrower’s. The only thing owed back is the same <em>quantity</em>. Aquinas frames this in <em>Summa Theologiae</em> II-II q.78: to charge for the <em>use</em> of money lent as a mutuum is to sell the same thing twice — once as the principal, once as its “use” — when for a fungible, consumable good, use and ownership cannot be separated the way they can for a house or a field.</p>
+<p>Benedict XIV’s 1745 encyclical <em>Vix Pervenit</em> is the clearest and latest magisterial restatement of the principle, and is unusually blunt about closing off mitigating arguments:</p>
+<blockquote class="blockquote">
+<p>“The law governing loans consists necessarily in the equality of what is given and returned; once the equality has been established, whoever demands more than that violates the terms of the loan.”</p>
+</blockquote>
+<blockquote class="blockquote">
+<p>“One cannot condone the sin of usury by arguing that the gain is not great or excessive, but rather moderate or small; neither can it be condoned by arguing that the borrower is rich; nor even by arguing that the money borrowed is not left idle, but is spent usefully.”</p>
+</blockquote>
+<p>Note what this rules out: usury is not defined by the <em>rate</em> being high, nor by the borrower’s ability to pay, nor by what the borrower does with the money. It is a claim about the <em>contract form</em> — a pure mutuum with anything demanded back beyond principal is usurious, full stop, regardless of the number.</p>
+</section>
+<section id="the-tituli-extrinseci-how-a-return-above-principal-can-still-be-licit" class="level3">
+<h3 class="anchored" data-anchor-id="the-tituli-extrinseci-how-a-return-above-principal-can-still-be-licit">1.2 The <em>tituli extrinseci</em> — how a return above principal can still be licit</h3>
+<p><em>Vix Pervenit</em> immediately qualifies this by naming a second category — contracts and circumstances “not at all intrinsic to the loan contract” that can licitly justify an additional payment “running parallel” to it:</p>
+<blockquote class="blockquote">
+<p>“By these remarks, however, We do not deny that at times together with the loan contract certain other titles — which are not at all intrinsic to the contract — may run parallel with it. From these other titles, entirely just and legitimate reasons arise to demand something over and above the amount due on the contract.”</p>
+</blockquote>
+<p>The scholastics (systematized above all by the <strong>School of Salamanca</strong> — Domingo de Soto, Luis de Molina, Leonardus Lessius) organized these into four recognized <em>tituli</em>:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Titulus</th>
+<th>What it compensates</th>
+<th>Modern analogue</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Damnum emergens</strong></td>
+<td>A loss the lender actually incurs by lending (e.g.&nbsp;forced to sell an asset at a bad moment)</td>
+<td>Operating / origination cost</td>
+</tr>
+<tr class="even">
+<td><strong>Lucrum cessans</strong></td>
+<td>Profit the lender forgoes by not deploying the money elsewhere</td>
+<td>Opportunity cost of capital</td>
+</tr>
+<tr class="odd">
+<td><strong>Periculum sortis</strong></td>
+<td>Risk that the principal itself is never repaid</td>
+<td>Default / credit risk premium</td>
+</tr>
+<tr class="even">
+<td><strong>Poena conventionalis</strong></td>
+<td>A pre-agreed penalty for late repayment</td>
+<td>Late fee / penalty rate</td>
+</tr>
+</tbody>
+</table>
+<p>Of these, <em>lucrum cessans</em> did the most theoretical work. Molina and Lessius argued that a professional moneylender who stands ready to lend to all comers has, in effect, a standing opportunity cost across his whole portfolio — Lessius’s own formulation is that “in order to lend indiscriminately to those coming by, you abstain from business and… undergo the loss of the profit which would come from this.” Molina treated rates up to roughly <strong>12%</strong> as reasonable in the commercial conditions of 16th-century Spain once opportunity cost and hazard were both counted. This is also why <em>contracts other than the mutuum</em> — <strong>census</strong> (a rent-charge secured on real property, ratified as distinct from usury in Pius V’s 1569 bull <em>Cum onus</em>, so long as it was secured by immovable property rather than a personal guarantee) and <strong>societas</strong> (equity-like risk partnership) — were never usurious in the first place: ownership of a fungible good was never transferred the way it is in a mutuum.</p>
+</section>
+</section>
+<section id="a-two-thousand-year-empirical-record" class="level2">
+<h2 class="anchored" data-anchor-id="a-two-thousand-year-empirical-record">2. A two-thousand-year empirical record</h2>
+<p>Rather than treat the tituli as pure abstraction, it’s possible to line up the actual numeric rates that Roman law, canon law, and post-Reformation civil statute treated as licit or as ceilings, across two millennia. Every figure below is a documented historical rate, not an interpolation.</p>
+<div class="cell">
+<div class="cell-output-display">
+<table class="table table-striped table-hover table-condensed caption-top table-sm small">
+<thead>
+<tr class="header">
+<th style="text-align: right;" data-quarto-table-cell-role="th">Year</th>
+<th style="text-align: left;" data-quarto-table-cell-role="th">Regime</th>
+<th style="text-align: left;" data-quarto-table-cell-role="th">Benchmark</th>
+<th style="text-align: right;" data-quarto-table-cell-role="th">Rate (%)</th>
+<th style="text-align: left;" data-quarto-table-cell-role="th">Risk class</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">-50</td>
+<td style="text-align: left;">Roman Republic</td>
+<td style="text-align: left;">Centesima usura (Senate cap)</td>
+<td style="text-align: right;">12.0</td>
+<td style="text-align: left;">general</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">533</td>
+<td style="text-align: left;">Byzantine (Justinian)</td>
+<td style="text-align: left;">Distinguished persons / farmers</td>
+<td style="text-align: right;">4.0</td>
+<td style="text-align: left;">safe</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">533</td>
+<td style="text-align: left;">Byzantine (Justinian)</td>
+<td style="text-align: left;">Non-business loans</td>
+<td style="text-align: right;">6.0</td>
+<td style="text-align: left;">moderate</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">533</td>
+<td style="text-align: left;">Byzantine (Justinian)</td>
+<td style="text-align: left;">Business loans</td>
+<td style="text-align: right;">8.0</td>
+<td style="text-align: left;">business</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">533</td>
+<td style="text-align: left;">Byzantine (Justinian)</td>
+<td style="text-align: left;">Maritime loans (foenus nauticum)</td>
+<td style="text-align: right;">12.0</td>
+<td style="text-align: left;">high_risk</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1467</td>
+<td style="text-align: left;">Papal States</td>
+<td style="text-align: left;">Monte di Pieta (Perugia), floor</td>
+<td style="text-align: right;">5.0</td>
+<td style="text-align: left;">secured</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1515</td>
+<td style="text-align: left;">Catholic Church</td>
+<td style="text-align: left;">Monte di Pieta ceiling (Lateran V)</td>
+<td style="text-align: right;">7.5</td>
+<td style="text-align: left;">secured</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1515</td>
+<td style="text-align: left;">Catholic theology</td>
+<td style="text-align: left;">Eck's licit rate</td>
+<td style="text-align: right;">5.0</td>
+<td style="text-align: left;">safe</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1545</td>
+<td style="text-align: left;">England (statute)</td>
+<td style="text-align: left;">Statutory ceiling</td>
+<td style="text-align: right;">10.0</td>
+<td style="text-align: left;">legal_ceiling</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1571</td>
+<td style="text-align: left;">England (statute)</td>
+<td style="text-align: left;">Statutory ceiling</td>
+<td style="text-align: right;">10.0</td>
+<td style="text-align: left;">legal_ceiling</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1600</td>
+<td style="text-align: left;">School of Salamanca</td>
+<td style="text-align: left;">Molina's reasonable ceiling</td>
+<td style="text-align: right;">12.0</td>
+<td style="text-align: left;">business</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1624</td>
+<td style="text-align: left;">England (statute)</td>
+<td style="text-align: left;">Statutory ceiling</td>
+<td style="text-align: right;">8.0</td>
+<td style="text-align: left;">legal_ceiling</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1651</td>
+<td style="text-align: left;">England (statute)</td>
+<td style="text-align: left;">Statutory ceiling</td>
+<td style="text-align: right;">6.0</td>
+<td style="text-align: left;">legal_ceiling</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1714</td>
+<td style="text-align: left;">England (statute)</td>
+<td style="text-align: left;">Statutory ceiling</td>
+<td style="text-align: right;">5.0</td>
+<td style="text-align: left;">legal_ceiling</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="index_files/figure-html/historical-plot-1.png" class="img-fluid figure-img" width="672"></p>
+<figcaption>Two millennia of documented licit-rate benchmarks, colored by the implicit risk class the rate was attached to. Safe/secured rates cluster near 5%; risk- or business-class rates run 8-12%; England’s statutory ceiling ratchets down for two centuries.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Three patterns stand out:</p>
+<ol type="1">
+<li><strong>A recurring ~5% “safe” floor.</strong> Justinian’s rate for “distinguished persons and farmers” (4%), the <em>monti di pietà</em>’s cost-recovery floor (5%), Eck’s defended licit rate (5%), and England’s eventual long-run resting ceiling (5%, from 1714 to the 1854 repeal) all converge on the same number, across completely independent legal systems separated by a thousand years. This is close to what a pure <em>lucrum cessans</em> rate — the return on the safest available alternative use of capital, with minimal risk or admin cost added — looked like across most of pre-modern history.</li>
+<li><strong>A risk-graduated spread on top of that floor.</strong> Justinian’s own code is explicit about this: 4% for the safest class of borrower, 6% for ordinary non-business loans, 8% for business loans, and 12% for maritime loans — the riskiest category in the ancient world, where losing the ship meant losing the principal entirely. That 4-to-12 spread is a <em>periculum sortis</em> premium, quantified by statute in 533 AD.</li>
+<li><strong>A cost-recovery rate that is explicitly <em>not</em> profit.</strong> The <em>monti di pietà</em>, founded from 1467 and approved at the Fifth Lateran Council in 1515 specifically <em>because</em> they charged just enough (5-7.5%) to cover their own operating costs against pawnbrokers charging 20-40%+, is the <em>damnum emergens</em> titulus in its purest applied form — a Church-sanctioned institution built to demonstrate that non-profit, cost-covering interest is not usury.</li>
+</ol>
+<p>This pattern is also consistent with the long-run macro-financial literature. Paul Schmelzing’s Bank of England study <em>“Eight Centuries of Global Real Interest Rates… 1311–2018”</em> reconstructs a continuous global real-rate series and finds a secular decline of roughly <strong>0.6–1.6 basis points per year</strong> sustained since the late Middle Ages, with the real-rate-minus-growth spread averaging <strong>around 2.5%</strong> over five centuries. The pre-modern “safe” benchmarks documented above (4-5%) sit comfortably within that long-run average once a modest <em>lucrum cessans</em> return over growth is added back — i.e., the scholastic “safe rate” and the modern econometric reconstruction of the actual safe real rate are not far apart.</p>
+</section>
+<section id="quantifying-a-licit-rate-today" class="level2">
+<h2 class="anchored" data-anchor-id="quantifying-a-licit-rate-today">3. Quantifying a licit rate today</h2>
+<p>Take the four-part tituli decomposition literally and translate it into a formula for the nominal rate a lender may licitly charge:</p>
+<p><span class="math display">\[
+r_{\text{just}} \;=\; \underbrace{\pi^e}_{\text{inflation}} \;+\; \underbrace{r_f}_{\text{lucrum cessans}} \;+\; \underbrace{c}_{\text{damnum emergens}} \;+\; \underbrace{\rho}_{\text{periculum sortis}}
+\]</span></p>
+<p>Inflation compensation is not itself one of the four tituli — a medieval theologian lending stable-value coin didn’t need it — but it is required to translate a <em>real</em> just return into the <em>nominal</em> rate a modern, inflation-indexed monetary system actually quotes loans in.</p>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>function (expected_inflation, real_risk_free_rate, admin_cost, 
+    risk_premium) 
+{
+    expected_inflation + real_risk_free_rate + admin_cost + risk_premium
+}</code></pre>
+</div>
+</div>
+<p>The inflation and risk-free components are current market prices (TIPS curve). The risk premium, though, is where a first pass at this kind of exercise is tempted to just guess — “informed by credit spreads” is doing a lot of work if it isn’t tied to an actual loss rate. Here it’s computed instead of assumed: <code>scripts/fetch_fred_chargeoffs.R</code> pulls the Federal Reserve’s actual net charge-off rate by loan type (credit cards, “other consumer” loans as an auto proxy, and single-family mortgages) directly from FRED, averages it over 2000-2026 to get a through-the-cycle figure (so it isn’t distorted by today’s near-zero mortgage losses or last year’s elevated card losses), and converts that into the spread a lender needs just to break even on expected losses: <span class="math inline">\(s = CO / (1 - CO)\)</span>. That’s a pure actuarial floor — real-world spreads typically run somewhat higher once a capital charge for <em>unexpected</em> loss is added — so treat these risk premiums as lower bounds, not full market-clearing estimates.</p>
+<p>Calibrating each component to current, cited market data (see <a href="#appendix-data-sources">Appendix</a>):</p>
+<div class="cell">
+<div class="cell-output-display">
+<table class="table table-striped table-hover table-condensed caption-top table-sm small">
+<thead>
+<tr class="header">
+<th style="text-align: left;" data-quarto-table-cell-role="th">Component</th>
+<th style="text-align: right;" data-quarto-table-cell-role="th">Value (%)</th>
+<th style="text-align: left;" data-quarto-table-cell-role="th">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">expected_inflation</td>
+<td style="text-align: right;">2.20</td>
+<td style="text-align: left; width: 34%;">10-Year TIPS breakeven inflation, June 30 2026 - the market's forward-looking expectation, consistent with pricing off the same TIPS curve as the risk-free rate below</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">expected_inflation_trailing_cpi</td>
+<td style="text-align: right;">4.20</td>
+<td style="text-align: left; width: 34%;">US CPI-U, all items, trailing 12-month, May 2026 (BLS) - backward-looking reference only, not used in the just-rate calc</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">expected_inflation_core_cpi</td>
+<td style="text-align: right;">2.82</td>
+<td style="text-align: left; width: 34%;">US CPI-U core (ex food/energy), trailing 12-month, May 2026 (BLS) - reference only</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">real_risk_free_rate</td>
+<td style="text-align: right;">2.15</td>
+<td style="text-align: left; width: 34%;">10-Year Treasury Inflation-Protected Security (TIPS) yield, close June 30 2026 (FRED DFII10)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">admin_cost_damnum_emergens</td>
+<td style="text-align: right;">2.00</td>
+<td style="text-align: left; width: 34%;">Illustrative consumer-lending operating-cost estimate (underwriting, servicing, collections overhead) -- not yet replaced with primary cost data</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">risk_premium_secured_mortgage</td>
+<td style="text-align: right;">0.43</td>
+<td style="text-align: left; width: 34%;">Computed from FRED CORSFRMACBS (Fed charge-off/delinquency release): expected-loss breakeven premium = avg net charge-off rate since 2000 (0.43%, through-cycle) / (1 - that rate)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">risk_premium_prime_auto</td>
+<td style="text-align: right;">2.72</td>
+<td style="text-align: left; width: 34%;">Computed from FRED CORCACBS, Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs). Avg net charge-off since 2000: 2.65%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">risk_premium_unsecured_revolving</td>
+<td style="text-align: right;">4.70</td>
+<td style="text-align: left; width: 34%;">Computed from FRED CORCCACBS: expected-loss breakeven premium = avg net charge-off rate since 2000 (4.49%, through-cycle) / (1 - that rate)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Applying the formula to three real loan products — varying only the risk premium, since inflation, the risk-free rate, and administrative cost are common to any US-dollar consumer loan — and comparing against actual quoted market APRs:</p>
+<div class="cell">
+<div class="cell-output-display">
+<table class="table table-striped table-hover table-condensed caption-top table-sm small">
+<thead>
+<tr class="header">
+<th style="text-align: left;" data-quarto-table-cell-role="th">Product</th>
+<th style="text-align: right;" data-quarto-table-cell-role="th">Tituli-justified rate (%)</th>
+<th style="text-align: right;" data-quarto-table-cell-role="th">Actual market APR (%)</th>
+<th style="text-align: right;" data-quarto-table-cell-role="th">Gap (pp)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">30yr fixed mortgage</td>
+<td style="text-align: right;">6.78</td>
+<td style="text-align: right;">6.47</td>
+<td style="text-align: right;">-0.31</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">New auto loan (avg)</td>
+<td style="text-align: right;">9.07</td>
+<td style="text-align: right;">6.92</td>
+<td style="text-align: right;">-2.15</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Credit card (avg account)</td>
+<td style="text-align: right;">11.05</td>
+<td style="text-align: right;">21.00</td>
+<td style="text-align: right;">9.95</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="index_files/figure-html/comparison-plot-1.png" class="img-fluid figure-img" width="672"></p>
+<figcaption>Tituli-justified rate vs.&nbsp;actual quoted market APR, by product. Mortgage and prime auto lending sit at or below what the classical decomposition would justify; unsecured revolving credit card debt sits well above it.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>The result is a sharp split, and using actual loss data instead of a guessed spread makes it sharper, not softer. <strong>Mortgages price almost exactly at the tituli-justified rate</strong> (a 0.31pp gap, on realized 25-year-average mortgage charge-offs of well under half a percent) — about as clean a validation of the decomposition as this kind of illustrative exercise is going to produce. <strong>Prime auto loans price noticeably below</strong> the justified rate (-2.15pp) — though this uses “other consumer loans” as an imperfect proxy for auto risk specifically (FRED has no bank-reported auto-only charge-off series), which likely <em>overstates</em> true auto risk by blending in higher-loss unsecured personal loans, so the real gap for auto is probably still more negative than shown. <strong>Unsecured revolving credit card debt prices nearly 10 percentage points <em>above</em> the justified rate</strong> (9.95pp) — using the average net charge-off rate credit card issuers have actually realized since 2000, not an assumption. That’s the modern, quantified analogue of what the scholastics would have called the usurious residual — the portion of the rate that can’t be traced back to any of the four legitimate tituli — and it’s larger, not smaller, once the risk premium is grounded in realized loss data rather than a plausible-sounding guess.</p>
+</section>
+<section id="is-the-government-funding-the-negative-gap" class="level2">
+<h2 class="anchored" data-anchor-id="is-the-government-funding-the-negative-gap">4. Is the government funding the negative gap?</h2>
+<p>Mortgages and prime auto loans came out <em>below</em> the tituli-justified rate. A natural question: is that gap real market efficiency, or is some third party quietly picking up part of the tab? For mortgages specifically there are two distinct, well-documented government channels that could do this — a credit-guarantee channel that would show up directly in the quoted APR, and a tax channel that wouldn’t touch the quoted APR at all but would lower the after-tax cost of borrowing. They turn out to matter very differently.</p>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 3 x 3
+  scenario                                              rate_pct gap_to_just_pct
+  &lt;chr&gt;                                                    &lt;dbl&gt;           &lt;dbl&gt;
+1 Actual market APR (today, with GSE backing)               6.47         -0.310 
+2 Counterfactual: no GSE subsidy (current, ~10bps)          6.57         -0.21  
+3 Counterfactual: no GSE subsidy (pre-crisis level, ~2~     6.72         -0.0600
+# A tibble: 2 x 3
+  scenario                                              rate_pct gap_to_just_pct
+  &lt;chr&gt;                                                    &lt;dbl&gt;           &lt;dbl&gt;
+1 Actual market APR (pre-tax, all borrowers)                6.47          -0.310
+2 After-tax effective rate for itemizer (14% of filers~     4.92          -1.86 
+# A tibble: 2 x 3
+  scenario                                              rate_pct gap_to_just_pct
+  &lt;chr&gt;                                                    &lt;dbl&gt;           &lt;dbl&gt;
+1 Actual market APR (pre-tax, all borrowers)                6.92           -2.15
+2 After-tax effective rate, income-eligible new-US-veh~     5.40           -3.67</code></pre>
+</div>
+</div>
+<section id="the-gse-credit-guarantee-shows-up-in-the-quoted-rate" class="level3">
+<h3 class="anchored" data-anchor-id="the-gse-credit-guarantee-shows-up-in-the-quoted-rate">4.1 The GSE credit guarantee (shows up in the quoted rate)</h3>
+<p>Fannie Mae and Freddie Mac charge an explicit guarantee fee (g-fee, ~65bps in 2024) to insure mortgage credit risk for investors — which is already priced into the market APR above, so it isn’t a hidden subsidy by itself. The question is whether that fee is priced <em>below</em> what a purely private insurer, with no implicit taxpayer backstop, would charge for the same risk. CBO’s own analysis suggests that gap has shrunk enormously since the GSEs were pushed toward fair-value pricing under conservatorship: today, CBO estimates raising the g-fee by roughly another 10bps would eliminate most of the remaining subsidy, versus a 20-50bps pass-through benefit it estimated in the pre-2008, fully-implicit-guarantee era.</p>
+<div class="cell">
+<div class="cell-output-display">
+<table class="table table-striped table-hover table-condensed caption-top table-sm small">
+<thead>
+<tr class="header">
+<th style="text-align: left;" data-quarto-table-cell-role="th">Scenario</th>
+<th style="text-align: right;" data-quarto-table-cell-role="th">Rate (%)</th>
+<th style="text-align: right;" data-quarto-table-cell-role="th">Gap to tituli-justified rate (pp)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left; width: 34%;">Actual market APR (today, with GSE backing)</td>
+<td style="text-align: right;">6.47</td>
+<td style="text-align: right;">-0.31</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; width: 34%;">Counterfactual: no GSE subsidy (current, ~10bps)</td>
+<td style="text-align: right;">6.57</td>
+<td style="text-align: right;">-0.21</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; width: 34%;">Counterfactual: no GSE subsidy (pre-crisis level, ~25bps)</td>
+<td style="text-align: right;">6.72</td>
+<td style="text-align: right;">-0.06</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Once the risk premium is grounded in realized mortgage losses rather than guessed, the gap to close is small to begin with (-0.31pp) — and the GSE channel now accounts for a meaningful share of it: today’s small residual subsidy narrows it to -0.21pp, and the larger pre-crisis-era subsidy would close most of the rest (-0.06pp). <strong>The GSE channel is a real, if modest, part of the story for mortgages</strong> — not because it’s large, but because the underlying gap it needs to explain turned out to be small once risk was priced correctly.</p>
+</section>
+<section id="the-mortgage-interest-deduction-doesnt-touch-the-quoted-rate-touches-who-actually-pays-it" class="level3">
+<h3 class="anchored" data-anchor-id="the-mortgage-interest-deduction-doesnt-touch-the-quoted-rate-touches-who-actually-pays-it">4.2 The mortgage interest deduction (doesn’t touch the quoted rate — touches who actually pays it)</h3>
+<p>The mortgage interest deduction (MID) works completely differently: it costs the federal government about $25-26 billion a year in foregone revenue (JCT/CRS, current law under the One Big Beautiful Bill Act), but it never appears in the APR a borrower is quoted. It only lowers the after-tax cost of that same APR, and only for the minority of filers who itemize — about 14% of returns in 2026, down from 31% before the 2017 TCJA nearly doubled the standard deduction. For a representative itemizer in a 24% marginal bracket:</p>
+<div class="cell">
+<div class="cell-output-display">
+<table class="table table-striped table-hover table-condensed caption-top table-sm small">
+<thead>
+<tr class="header">
+<th style="text-align: left;" data-quarto-table-cell-role="th">Scenario</th>
+<th style="text-align: right;" data-quarto-table-cell-role="th">Rate (%)</th>
+<th style="text-align: right;" data-quarto-table-cell-role="th">Gap to tituli-justified rate (pp)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left; width: 34%;">Actual market APR (pre-tax, all borrowers)</td>
+<td style="text-align: right;">6.47</td>
+<td style="text-align: right;">-0.31</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; width: 34%;">After-tax effective rate for itemizer (14% of filers, 24% bracket)</td>
+<td style="text-align: right;">4.92</td>
+<td style="text-align: right;">-1.86</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>For that itemizing minority, the effective after-tax rate (4.92%) sits <strong>1.86 percentage points below</strong> the tituli-justified rate — a materially larger gap than anything the GSE channel produces, funded by general federal revenue rather than priced into the loan itself. The other 86% of mortgage holders, who take the standard deduction, get none of this and pay the full pre-tax rate. So to directly answer the question: <strong>yes, but narrowly and unevenly</strong> — government participation in the mortgage “gap” runs almost entirely through the tax code rather than through credit guarantees today, and it’s concentrated on the roughly one-in-seven borrowers who itemize (who skew toward higher income and larger loan balances), not spread across all mortgage holders.</p>
+</section>
+<section id="the-auto-loan-gap-now-partly-a-tax-story-too-plus-a-private-one" class="level3">
+<h3 class="anchored" data-anchor-id="the-auto-loan-gap-now-partly-a-tax-story-too-plus-a-private-one">4.3 The auto-loan gap: now partly a tax story too, plus a private one</h3>
+<p>Auto loans show a larger below-justified gap (-2.15pp — though as noted above, this uses an imperfect risk proxy that likely overstates true auto risk, so treat this figure as conservative). This section originally said auto loan interest carries no tax benefit at all — that’s now out of date. The One Big Beautiful Bill Act (OBBBA, signed July 2025) created a new <strong>above-the-line</strong> deduction for interest on loans used to buy new, US-assembled personal vehicles, for tax years 2025-2028: up to $10,000/year, available even to standard-deduction filers, phasing out above $100k MAGI (single) / $200k (joint). Unlike the mortgage interest deduction, this doesn’t require itemizing, so its reach among new-car buyers is much broader than MID’s ~14% of filers — though it’s narrower than MID in another way, since it excludes used vehicles, non-US-assembled vehicles, and commercial use entirely.</p>
+<div class="cell">
+<div class="cell-output-display">
+<table class="table table-striped table-hover table-condensed caption-top table-sm small">
+<thead>
+<tr class="header">
+<th style="text-align: left;" data-quarto-table-cell-role="th">Scenario</th>
+<th style="text-align: right;" data-quarto-table-cell-role="th">Rate (%)</th>
+<th style="text-align: right;" data-quarto-table-cell-role="th">Gap to tituli-justified rate (pp)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left; width: 34%;">Actual market APR (pre-tax, all borrowers)</td>
+<td style="text-align: right;">6.92</td>
+<td style="text-align: right;">-2.15</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; width: 34%;">After-tax effective rate, income-eligible new-US-vehicle buyer (22% bracket)</td>
+<td style="text-align: right;">5.40</td>
+<td style="text-align: right;">-3.67</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>For an income-eligible buyer of a new, US-assembled vehicle, this adds another ~1.5pp to the gap on top of whatever the market rate already reflects (-2.15pp -&gt; roughly -3.67pp after-tax) — structurally the same story as the mortgage deduction: a federal tax subsidy that doesn’t touch the quoted APR but does lower what a specific, eligible subset of borrowers actually pays.</p>
+<p>Layered on top of that tax channel is the older, private explanation: manufacturer subvention. Captive lenders held 53.6% of new-vehicle financing in Q1 2026, and automakers routinely buy down loan rates (down to 0% on some models) as a sales incentive, cross-subsidized through the vehicle’s own price rather than through taxpayers. That subsidy has been shrinking — 0% APR offers fell below 1% of deals in early 2026 for the first time since 2004, as tariff-driven cost pressure squeezed manufacturer incentive budgets. So the auto gap, unlike the mortgage gap, is a mix of a (new, narrow) federal tax subsidy and an older private manufacturer subsidy, not a credit-guarantee story — there’s no GSE-equivalent for auto debt.</p>
+<p>Credit cards, by contrast, benefit from none of this — no GSE-equivalent, no interest deductibility, no manufacturer subvention — which is part of why their gap above the tituli-justified rate is the cleanest of the three: an unsubsidized market outcome, not a policy artifact.</p>
+</section>
+</section>
+<section id="caveats" class="level2">
+<h2 class="anchored" data-anchor-id="caveats">5. Caveats</h2>
+<ul>
+<li>This is not a reconstruction of Schmelzing’s actual multi-century dataset (which required data-file access this analysis did not have); the historical rates used here are individually documented benchmark points from primary/secondary sources, not a continuous time series.</li>
+<li>The risk premium (periculum sortis) is computed from actual FRED charge-off data, not assumed — but it’s a pure expected-loss breakeven, not a full market-clearing spread, and real lenders also price for unexpected loss/capital cost on top of it, so treat these as lower bounds. The “prime auto” figure specifically uses FRED’s “other consumer loans” series as a proxy, since no bank-reported auto-only charge-off series exists publicly; that series blends in higher-loss unsecured personal loans and so likely overstates true prime-auto risk. The administrative-cost (damnum emergens) figure is still an illustrative estimate, not yet replaced with primary bank cost-accounting data.</li>
+<li>The GSE subsidy and MID figures are national, order-of-magnitude estimates (CBO/JCT/Tax Foundation) applied to a single representative borrower; actual pass-through and tax benefit vary by loan, income, and state.</li>
+<li>Applying a 18th-century magisterial framework to 21st-century consumer credit products is this analysis’s own extension, not settled Church teaching about specific numbers — <em>Vix Pervenit</em> condemns a contract <em>form</em>, not a rate table.</li>
+</ul>
+</section>
+<section id="appendix-data-sources" class="level2">
+<h2 class="anchored" data-anchor-id="appendix-data-sources">Appendix: data sources</h2>
+<div class="cell">
+<div class="cell-output-display">
+<table class="table table-striped table-hover table-condensed caption-top table-sm small">
+<thead>
+<tr class="header">
+<th style="text-align: left;" data-quarto-table-cell-role="th">Item</th>
+<th style="text-align: left;" data-quarto-table-cell-role="th">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">-50 Centesima usura (Senate cap)</td>
+<td style="text-align: left; width: 34%;">Senate decree, 50 BC, capping the pre-existing centesima usura</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">533 Distinguished persons / farmers</td>
+<td style="text-align: left; width: 34%;">Codex Justinianus 4.32.26</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">533 Non-business loans</td>
+<td style="text-align: left; width: 34%;">Codex Justinianus 4.32.26</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">533 Business loans</td>
+<td style="text-align: left; width: 34%;">Codex Justinianus 4.32.26</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">533 Maritime loans (foenus nauticum)</td>
+<td style="text-align: left; width: 34%;">Codex Justinianus 4.32.26</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1467 Monte di Pieta (Perugia), floor</td>
+<td style="text-align: left; width: 34%;">First monte di pieta, Perugia 1467; Vatican-sanctioned cost-recovery lending</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1515 Monte di Pieta ceiling (Lateran V)</td>
+<td style="text-align: left; width: 34%;">Fifth Lateran Council, Inter Multiplices (Leo X, 1515), approving monti di pieta</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1515 Eck's licit rate</td>
+<td style="text-align: left; width: 34%;">Johann Eck, De Contractu Quinque de Centum (1515)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1545 Statutory ceiling</td>
+<td style="text-align: left; width: 34%;">Act Against Usury, 1545 (Henry VIII)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1571 Statutory ceiling</td>
+<td style="text-align: left; width: 34%;">Act Against Usury, 1571 (Elizabeth I, revived 1545 statute)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1600 Molina's reasonable ceiling</td>
+<td style="text-align: left; width: 34%;">Luis de Molina, De Iustitia et Iure, on lucrum cessans-justified rates</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1624 Statutory ceiling</td>
+<td style="text-align: left; width: 34%;">Act against Usury, 1624</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1651 Statutory ceiling</td>
+<td style="text-align: left; width: 34%;">Usury reduction, 1651 (ratified 1660)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1714 Statutory ceiling</td>
+<td style="text-align: left; width: 34%;">Usury reduction, 1713/14 - held until 1854 repeal</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1745 Vix Pervenit reaffirmation</td>
+<td style="text-align: left; width: 34%;">Benedict XIV, Vix Pervenit - reaffirms mutuum principle, allows tituli extrinseci</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">expected_inflation</td>
+<td style="text-align: left; width: 34%;">10-Year TIPS breakeven inflation, June 30 2026 - the market's forward-looking expectation, consistent with pricing off the same TIPS curve as the risk-free rate below</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">expected_inflation_trailing_cpi</td>
+<td style="text-align: left; width: 34%;">US CPI-U, all items, trailing 12-month, May 2026 (BLS) - backward-looking reference only, not used in the just-rate calc</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">expected_inflation_core_cpi</td>
+<td style="text-align: left; width: 34%;">US CPI-U core (ex food/energy), trailing 12-month, May 2026 (BLS) - reference only</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">real_risk_free_rate</td>
+<td style="text-align: left; width: 34%;">10-Year Treasury Inflation-Protected Security (TIPS) yield, close June 30 2026 (FRED DFII10)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">admin_cost_damnum_emergens</td>
+<td style="text-align: left; width: 34%;">Illustrative consumer-lending operating-cost estimate (underwriting, servicing, collections overhead) -- not yet replaced with primary cost data</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">risk_premium_secured_mortgage</td>
+<td style="text-align: left; width: 34%;">Computed from FRED CORSFRMACBS (Fed charge-off/delinquency release): expected-loss breakeven premium = avg net charge-off rate since 2000 (0.43%, through-cycle) / (1 - that rate)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">risk_premium_prime_auto</td>
+<td style="text-align: left; width: 34%;">Computed from FRED CORCACBS, Charge-Off Rate on Consumer Loans, All Commercial Banks -- broad category (installment + auto + other); not auto-specific, FRED has no separate bank-reported auto series, so this is used as an imperfect proxy for auto risk and likely overstates it (blends in higher-loss unsecured personal-loan charge-offs). Avg net charge-off since 2000: 2.65%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">risk_premium_unsecured_revolving</td>
+<td style="text-align: left; width: 34%;">Computed from FRED CORCCACBS: expected-loss breakeven premium = avg net charge-off rate since 2000 (4.49%, through-cycle) / (1 - that rate)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">30yr fixed mortgage</td>
+<td style="text-align: left; width: 34%;">Freddie Mac PMMS, week of June 25 2026</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">New auto loan (avg)</td>
+<td style="text-align: left; width: 34%;">Bankrate weekly survey, 60-month new car loan, 2026</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">New auto loan (super-prime)</td>
+<td style="text-align: left; width: 34%;">Experian State of the Automotive Finance Market, Q4 2025</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">New auto loan (deep subprime)</td>
+<td style="text-align: left; width: 34%;">Experian State of the Automotive Finance Market, Q4 2025</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Credit card (avg account)</td>
+<td style="text-align: left; width: 34%;">Federal Reserve G.19, Q1 2026 average APR across all accounts</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Credit card (new offers)</td>
+<td style="text-align: left; width: 34%;">LendingTree/Bankrate survey, June 2026</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">gse_gfee_current</td>
+<td style="text-align: left; width: 34%;">FHFA Single-Family Guarantee Fees Report, 2024 average across Fannie Mae/Freddie Mac acquisitions</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">gse_implicit_subsidy_current</td>
+<td style="text-align: left; width: 34%;">CBO: raising the g-fee by ~10bps would eliminate most of the GSEs' remaining federal subsidy (post-conservatorship, fair-value pricing)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">gse_implicit_subsidy_precrisis</td>
+<td style="text-align: left; width: 34%;">CBO pre-2008 estimate of the pass-through benefit to conforming borrowers from the (then fully implicit) GSE guarantee; contemporary range cited as 20-50bps</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">mid_revenue_cost_current</td>
+<td style="text-align: left; width: 34%;">JCT/CRS estimate of mortgage interest deduction's federal revenue cost, 2024-2025 (current law under OBBBA)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">mid_itemizer_share_2026</td>
+<td style="text-align: left; width: 34%;">Tax Foundation estimate of the share of filers itemizing in 2026 under the One Big Beautiful Bill Act</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">representative_marginal_tax_rate</td>
+<td style="text-align: left; width: 34%;">Illustrative marginal federal bracket for a typical itemizing homeowner (itemizers skew toward higher incomes)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">auto_loan_deduction_cap</td>
+<td style="text-align: left; width: 34%;">OBBBA (2025) new above-the-line deduction for interest on loans for new, US-assembled personal vehicles, tax years 2025-2028 (IRS/Treasury guidance)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">auto_loan_marginal_tax_rate</td>
+<td style="text-align: left; width: 34%;">Illustrative marginal federal bracket for a representative new-car buyer under the deduction's MAGI phase-out ($100k single / $200k joint)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
