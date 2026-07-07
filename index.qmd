@@ -224,3 +224,8 @@ bind_rows(
 ) |>
   nice_table(col.names = c("Item", "Source"), wrap_cols = 2)
 ```
+
+
+---
+
+*[View source on GitHub](https://github.com/bleonardi/Just_Interest_Analysis){target="_blank"}*
